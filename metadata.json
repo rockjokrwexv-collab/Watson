@@ -1,0 +1,6 @@
+{
+  "name": "Pilot Glass",
+  "description": "Liquid-glass AI voice assistant with multilingual speech input, spoken replies, live spotlight answer cards, and smart timers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
